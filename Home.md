@@ -7,7 +7,7 @@ The goal of my proposed project is to determine possible errors in RNA-Seq diffe
 
 Long Read Reference (LRR)
 Tgut_diploid_1.0 (Pacific Biosciences)
-https://www.ncbi.nlm.nih.gov/assembly/GCF_000151805.1
+https://www.ncbi.nlm.nih.gov/assembly/GCA_002008985.2/
 Total sequence length
 1,982,686,095
 Total assembly gap length
