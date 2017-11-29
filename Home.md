@@ -56,6 +56,13 @@ Sample 2 - Control SRR5001848
 a. https://www.ncbi.nlm.nih.gov/biosample/SAMN05981662
 Sample 3 – Control SRR5001850
 a. https://www.ncbi.nlm.nih.gov/biosample/SAMN05981663
+
+Sample 1 - 2 DPI SRR5001849
+ 
+Sample 2 - 2 DPI SRR5001845
+
+Sample 3 - 2 DPI SRR5001843
+
 Sample 1 - 4 Days Post Infection (DPI) SRR5001844
 a. https://www.ncbi.nlm.nih.gov/biosample/SAMN05981679
 Sample 2 - 4 Days Post Infection (DPI) SRR5001847
